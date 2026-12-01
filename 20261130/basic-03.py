@@ -32,6 +32,3 @@ print(f'PI={math.pi}')
 print(f'PI={math.pi:10.3f}')
 print(f'PI={math.pi:6.0f}')
 print(f'PI={math.pi:.3f}')
-
-
-#######
